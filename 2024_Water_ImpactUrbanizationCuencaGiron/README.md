@@ -1,6 +1,9 @@
 ## Study summary
 Urban areas exert pressures on nearby aquatic ecosystems through the presence of impervious areas and the accumulation of pollutants. These pressures can be exacerbated further during periods of droughts, especially in developing countries, where growth in urban infrastructure tends to be faster than the associated construction of sewage systems. We chose the province of Azuay (Ecuador) as study region, focusing on the urban areas of Cuenca and Giron. Over the course of one year, twelve locations (three upstream and three downstream in each area) were sampled four times to illustrate (1) the impact of urban areas and (2) the impact of drought on abiotic river conditions. The obtained results show that the urban areas of Cuenca and Giron do indeed cause significantly elevated nutrient concentrations in the river systems that pass through them. Moreover, changes in physicochemical conditions were exacerbated by periods of drought. The observed impact is typical for pollution through the discharge of domestic wastewater, which tends to be insufficiently treated. Additional investments to improve treatment efficiency and capacity are essential factors to safeguard environmental health, while studies on substance balances and the development of ecological models are needed to support environmental decision-making that underlies such management.
 
+## Publication status
+This study has not yet been published.
+
 ## Structure of the folder
 - [Folder] Data: An empty folder with a reference to where the data can be found. Necessary to keep for the scripts.
 - [Folder] Scripts: A folder with three scripts used for the calculations. Input data comes from the folder <i>Data</i>.
