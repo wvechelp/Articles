@@ -7,9 +7,9 @@ occasionally complemented with additional files (e.g., <i>Rproject</i>, ...) and
 each folder, additional information can be found in the included <i>README</i> file.
 
 ## Content of the repository
-- <b>2024_Water_ImpactUrbanizationCuencaGiron</b>  
+- <b>2026_CEI_ImpactUrbanizationCuencaGiron</b>  
   Study on the impact of urban areas (Cuenca & Giron, Ecuador) on the abiotic water conditions of the passing river system,
-  submitted to the journal <i>Water</i>.
+  submitted to the journal <i>City and Environment Interactions</i>.
 
 ## More publications
 Interested in the topic of freshwater monitoring and assessment? Have a look at our other publications for which we have not (yet) uploaded the 
